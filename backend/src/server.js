@@ -37,8 +37,9 @@ app.get('/api/health', (_req, res) => {
   res.status(200).json({
     success: true,
     service: 'DocuMind Backend',
-    model: env.geminiModel,
-    geminiConfigured: Boolean(env.geminiApiKey),
+    provider: env.llmProvider,
+    model: env.llmModel,
+    llmConfigured: Boolean(env.llmApiKey),
     timestamp: new Date().toISOString(),
   });
 });

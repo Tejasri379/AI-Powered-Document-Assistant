@@ -1,6 +1,6 @@
 import { env } from '../config/env.js';
 import { AppError } from '../middleware/errorHandler.js';
-import { askDocumentQuestion } from '../services/geminiService.js';
+import { askDocumentQuestion } from '../services/llmService.js';
 import { sessionStore } from '../services/sessionStore.js';
 
 export async function chatWithDocument(req, res, next) {

@@ -1,6 +1,6 @@
 import { AppError } from '../middleware/errorHandler.js';
 import { extractDocumentText } from '../services/documentParser.js';
-import { extractDocumentInsights } from '../services/geminiService.js';
+import { extractDocumentInsights } from '../services/llmService.js';
 import { sessionStore } from '../services/sessionStore.js';
 
 export async function uploadDocument(req, res, next) {

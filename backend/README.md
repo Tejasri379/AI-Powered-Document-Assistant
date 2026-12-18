@@ -1,6 +1,6 @@
 # DocuMind Backend
 
-Node.js + Express backend for **DocuMind (AI-Powered Document Assistant)** using **Gemini** (`@google/genai`), **Multer**, and **pdf-parse**.
+Node.js + Express backend for **DocuMind (AI-Powered Document Assistant)** supporting **Gemini**, **Grok (xAI)**, **Groq**, and **OpenAI**, along with **Multer** and **pdf-parse**.
 
 ## Setup & Run
 
@@ -13,8 +13,8 @@ npm start
 
 Configure environment variables in `.env` (see `.env.example`):
 - `PORT=5000`
-- `GEMINI_API_KEY=...`
-- `GEMINI_MODEL=gemini-3.5-flash-lite`
+- `LLM_PROVIDER=gemini` (`gemini` | `grok` | `groq` | `openai`)
+- Set the matching key/model (e.g. `GEMINI_API_KEY` + `GEMINI_MODEL`, or `GROK_API_KEY` + `GROK_MODEL`, or `GROQ_API_KEY` + `GROQ_MODEL`, or `OPENAI_API_KEY` + `OPENAI_MODEL`)
 - `CORS_ORIGIN=*`
 - `MAX_FILE_SIZE_MB=10`
 - `MAX_DOC_CHARS=120000`
