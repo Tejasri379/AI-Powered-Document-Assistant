@@ -22,7 +22,7 @@ function ChatBox({
   }
 
   return (
-    <section className="chat-section">
+    <section className="chat-section" id="chat">
       <div className="section-heading">
         <div>
           <h2>Ask Your Document</h2>

@@ -41,7 +41,7 @@ onFileSelect(null);
 }
 
 return (
-<section className="upload-section">
+<section className="upload-section" id="upload">
 <div className="section-heading">
 <div>
 <h2>Upload Document</h2>

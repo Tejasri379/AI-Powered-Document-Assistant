@@ -5,17 +5,33 @@
   box-sizing: border-box;
 }
 
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background: #f7f7fc;
-  color: #25243a;
+  font-family: Inter, Arial, Helvetica, sans-serif;
+  background: #b9caff;
+  color: #34354b;
 }
 
 button,
-input {
+input,
+select,
+textarea {
   font-family: inherit;
 }
 
 button {
-  transition: background 0.2s ease;
+  transition: all 0.2s ease;
+}
+
+#root {
+  max-width: none;
+  padding: 0;
+  text-align: left;
 }
