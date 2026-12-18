@@ -1,0 +1,400 @@
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+
+.header {
+  height: 80px;
+  background: white;
+  border-bottom: 1px solid #e8e8ef;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 7%;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  width: 42px;
+  height: 42px;
+  background: #635bdb;
+  color: white;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.brand h2 {
+  font-size: 21px;
+  color: #25243a;
+}
+
+.brand p {
+  font-size: 12px;
+  color: #77758a;
+  margin-top: 3px;
+}
+
+.header-label {
+  background: #f0efff;
+  color: #635bdb;
+  padding: 9px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Main section */
+
+.main-container {
+  width: 86%;
+  max-width: 1200px;
+  margin: 45px auto;
+  flex: 1;
+}
+
+.welcome-section {
+  margin-bottom: 35px;
+}
+
+.welcome-section h1 {
+  font-size: 32px;
+  color: #25243a;
+  margin-bottom: 10px;
+}
+
+.welcome-section p {
+  color: #77758a;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Content layout */
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.upload-section,
+.chat-section {
+  background: white;
+  border: 1px solid #e8e8ef;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 5px 20px rgba(30, 30, 70, 0.04);
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 25px;
+}
+
+.section-heading h2 {
+  font-size: 19px;
+  color: #25243a;
+  margin-bottom: 7px;
+}
+
+.section-heading p {
+  font-size: 13px;
+  color: #88869a;
+  line-height: 1.5;
+}
+
+.step-number {
+  background: #f0efff;
+  color: #635bdb;
+  padding: 7px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* Upload area */
+
+.upload-area {
+  min-height: 250px;
+  border: 2px dashed #c9c5f5;
+  background: #fafaff;
+  border-radius: 13px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.upload-area:hover {
+  background: #f3f2ff;
+  border-color: #635bdb;
+}
+
+.upload-icon {
+  width: 55px;
+  height: 55px;
+  background: #e9e7ff;
+  color: #635bdb;
+  border-radius: 15px;
+  font-size: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.upload-area h3 {
+  font-size: 15px;
+  color: #333149;
+  margin-bottom: 9px;
+}
+
+.upload-area p {
+  font-size: 12px;
+  color: #88869a;
+  margin-bottom: 18px;
+}
+
+.browse-button {
+  background: #635bdb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 22px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.browse-button:hover {
+  background: #5149c3;
+}
+
+.file-types {
+  color: #9997a8;
+  font-size: 11px;
+  margin-top: 15px;
+}
+
+/* Selected file */
+
+.selected-file {
+  margin-top: 20px;
+  padding: 14px;
+  background: #f8f8fc;
+  border: 1px solid #e8e8ef;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.file-icon {
+  font-size: 25px;
+}
+
+.file-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.file-details h4 {
+  font-size: 13px;
+  color: #333149;
+  overflow-wrap: anywhere;
+}
+
+.file-details p {
+  font-size: 11px;
+  color: #88869a;
+  margin-top: 5px;
+}
+
+.remove-button {
+  background: transparent;
+  border: none;
+  color: #dc5252;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* Chat section */
+
+.chat-window {
+  min-height: 290px;
+  background: #fafaff;
+  border: 1px solid #eeedf5;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.empty-chat {
+  text-align: center;
+  max-width: 300px;
+}
+
+.chat-icon {
+  width: 55px;
+  height: 55px;
+  background: #e9e7ff;
+  color: #635bdb;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  margin: 0 auto 17px;
+}
+
+.empty-chat h3 {
+  font-size: 16px;
+  color: #333149;
+  margin-bottom: 9px;
+}
+
+.empty-chat p {
+  color: #88869a;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* Question form */
+
+.question-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.question-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #e4e3ed;
+  border-radius: 9px;
+  outline: none;
+  font-size: 13px;
+}
+
+.question-form input:focus {
+  border-color: #635bdb;
+}
+
+.question-form input:disabled {
+  background: #f5f5f8;
+  cursor: not-allowed;
+}
+
+.question-form button {
+  background: #635bdb;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 0 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.question-form button:disabled {
+  background: #b9b6d7;
+  cursor: not-allowed;
+}
+
+.chat-note {
+  font-size: 11px;
+  color: #9997a8;
+  margin-top: 13px;
+}
+
+/* Status message */
+
+.status-message {
+  margin-top: 20px;
+  background: #f0efff;
+  color: #5149a9;
+  border: 1px solid #dedbff;
+  padding: 14px;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Footer */
+
+.footer {
+  text-align: center;
+  padding: 22px;
+  border-top: 1px solid #e8e8ef;
+  color: #88869a;
+  font-size: 12px;
+}
+
+/* Responsive design */
+
+@media (max-width: 850px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .main-container {
+    width: 90%;
+  }
+}
+
+@media (max-width: 500px) {
+  .header {
+    padding: 0 5%;
+    height: 70px;
+  }
+
+  .brand h2 {
+    font-size: 18px;
+  }
+
+  .brand p {
+    font-size: 10px;
+  }
+
+  .header-label {
+    display: none;
+  }
+
+  .main-container {
+    margin: 30px auto;
+  }
+
+  .welcome-section h1 {
+    font-size: 25px;
+  }
+
+  .upload-section,
+  .chat-section {
+    padding: 18px;
+  }
+
+  .question-form button {
+    padding: 0 14px;
+  }
+}

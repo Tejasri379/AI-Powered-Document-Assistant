@@ -1,0 +1,21 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f7fc;
+  color: #25243a;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+button {
+  transition: background 0.2s ease;
+}
